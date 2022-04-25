@@ -6,13 +6,11 @@ We use Convox v2 racks (based on ECS).
 
 ### Convox console
 
-Url: https://convox.schibsted.cool/
-
-Authentication is handled by Okta.
+You can find Convox app in Okta.
 
 ### Convox CLI
 
-Follow [instructions](https://docs.convox.com/getting-started/introduction#install-the-convox-cli-and-login) to install and connect CLI. Remember to login to `convox.schibsted.cool`.
+Follow [instructions](https://docs.convox.com/getting-started/introduction#install-the-convox-cli-and-login) to install and connect CLI. Remember to login to `convox.***.cool`.
 
 Tips:
 
