@@ -32,12 +32,3 @@ Useful commands:
 * `convox resources` - list resources for an app
 You can also login to an app container. To do that execute convox exec <process id> /bin/sh.
 To execute commands on a specific app or rack add `--app=app-name` or `--rack=rack-name` to those commands.
-
-To connect to the database:
-
-* run `convox resources`
-* copy login and password from the connection string
-* setup a connection using `localhost:5432` and credentials from above
-* run `convox resources proxy database` - it will create a proxy at `localhost:5432` so make sure you don't have any local db servers running
-* connect to the database and do whatever you wanted to do
-* make sure to stop proxy process when you're done
